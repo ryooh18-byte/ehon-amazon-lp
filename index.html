@@ -218,9 +218,9 @@ AIで副収入を得るための方法を分かりやすく発信しています
         </div>
         <p>ChatGPTで物語・イラストを作り、Amazonで絵本として販売する方法です。</p>
         <ul class="check-list">
-          <li>ChatGPT・画像生成AI・Canva・Amazon KDPだけで、作成から販売まで進められる</li>
+          <li>ChatGPT・画像生成AI・Canva・Kindle Create・Amazon KDPだけで、作成から販売まで進められる</li>
           <li>パソコンやAIが得意でなくても、一つずつ順番に進めれば挑戦できる</li>
-          <li>印刷・発送はAmazon側が対応するので、在庫を持たずに始められる</li>
+          <li>電子書籍なので、印刷・在庫・発送なしで始められる</li>
         </ul>
       </div>
     </section>
@@ -231,7 +231,7 @@ AIで副収入を得るための方法を分かりやすく発信しています
         <div class="section-head">
           <p class="eyebrow steps-kicker">STEPS</p>
           <h2>作り方の3ステップ</h2>
-          <p>ChatGPTと画像生成AI、Canva、Amazon KDPを使って、実際に絵本を作って販売するまでの流れを解説します。</p>
+          <p>ChatGPTと画像生成AI、Canva、Kindle Create、Amazon KDPを使って、実際に絵本を作って販売するまでの流れを解説します。</p>
         </div>
 
         <article class="step" data-step="01">
@@ -589,7 +589,15 @@ Kindle向け電子絵本として使える、統一感のある挿絵生成用�
 ■選定アートスタイル
 （日本語で1〜2文、なぜこの年齢に合うかを簡潔に説明）
 ■表紙
-[英語の画像生成用プロンプト]</pre>
+[英語の画像生成用プロンプト]
+■1ページ目
+[英語の画像生成用プロンプト]
+■2ページ目
+[英語の画像生成用プロンプト]
+以降、指定された本文ページ数まで同じ形式で作成する。
+■裏表紙
+[英語の画像生成用プロンプト]
+※英語の画像生成用プロンプトは、それぞれコードブロックで出力する。</pre>
             </details>
           </div>
           <div class="plain-box">
@@ -614,16 +622,17 @@ Kindle向け電子絵本として使える、統一感のある挿絵生成用�
         <article class="step" data-step="03">
           <span class="step-label">STEP 3</span>
           <h3>Canvaで絵本データを作り、Amazonで出品する</h3>
-          <p>イラストがそろったら、Canvaで文章と画像を配置して絵本データを作り、Amazon KDPで出品します。</p>
+          <p>イラストがそろったら、Canvaで文章と画像を配置して絵本データを作ります。それをKindle Create（Amazonの無料ソフト）で電子書籍の形にして、Amazon KDPで出品します。</p>
           <img class="illustration" src="./assets/canva-screen-example.webp" alt="Canvaで絵本データを作る画面例">
           <ul class="check-list">
             <li>Canvaを開く</li>
-            <li>「絵本」「A4」「正方形」などでデザインを作成</li>
+            <li>「カスタムサイズ」で、幅1600×高さ2560ピクセルのデザインを作成</li>
             <li>画像をページごとに配置</li>
             <li>ChatGPTで作った本文を入れる</li>
             <li>フォント・余白・文字サイズを整える</li>
             <li>表紙・裏表紙を作る</li>
-            <li>PDF形式でダウンロードする</li>
+            <li>全ページを「PDF（印刷）」でダウンロードする</li>
+            <li>表紙のページだけ、「JPG」でもダウンロードする（出品のときに使います）</li>
           </ul>
           <div class="rule">
             <div><b>コツ</b><p>文字は大きめがおすすめです。対象年齢に合わせて、1ページあたりの文章量と、声に出して読んだときのリズムを整えましょう。</p></div>
@@ -635,22 +644,34 @@ Kindle向け電子絵本として使える、統一感のある挿絵生成用�
               <li>本文ページは余白をしっかり取る</li>
               <li>文字と背景の色が近すぎないようにする</li>
               <li>ページごとにフォントや色を変えすぎない</li>
-              <li>印刷用PDFで書き出す</li>
             </ul>
           </div>
-          <div class="note"><b>注意：</b>Amazonにアップロードする場合は、サイズ・余白・塗り足しなどの指定があります。作成前に最新ルールを確認しておくと安心です。</div>
+          <div class="plain-box">
+            <h3>Kindle Createで電子書籍の形にする</h3>
+            <ul class="check-list">
+              <li><a href="https://kdp.amazon.co.jp/ja_JP/help/topic/GUGQ4WDZ92F733GC" target="_blank" rel="noopener noreferrer">KDP公式のKindle Createのページ</a>から、パソコンにダウンロードしてインストールする</li>
+              <li>最初は英語の画面なので、「Help」→「Settings」→「Language」で「日本語」を選び、「Save」を押す</li>
+              <li>「新規作成」を押し、「マンガ」を選ぶ（絵本もこの形式で作ります）</li>
+              <li>読む方向で「左から右」を選ぶ（横書きの文章のとき）</li>
+              <li>「ファイルを選択」で、CanvaでダウンロードしたPDFを読み込む</li>
+              <li>ページの順番を確かめて、プロジェクトを保存する</li>
+              <li>「エクスポート」を押して、KPFファイルを作る</li>
+            </ul>
+          </div>
+          <div class="note"><b>注意：</b>Kindle Createは、パソコン（Windows・Mac）で使うソフトです。保存したプロジェクト（.kcb）は、あとで直すときに使うので残しておきましょう。</div>
           <img class="illustration" src="https://inquisitive-link-d37.notion.site/image/attachment%3A6b7adfb5-0dbe-4349-a1f5-c6f2778bade9%3A5381a028-85ca-44b2-bc32-aefc8f54b0ac.png?table=block&amp;id=a132caa8-5e44-460b-b847-042be972b5f1&amp;spaceId=83c41132-38fb-814e-90da-00036f280768&amp;width=2000&amp;userId=&amp;cache=v2&amp;imgBuildSrc=requestProxiedImageUrl" alt="Amazon KDPへの出品画面例">
           <ul class="check-list">
             <li>Amazon KDPに登録・ログイン</li>
-            <li>「ペーパーバック」または「電子書籍」を選択</li>
+            <li>「電子書籍（Kindle本）」を選択</li>
             <li>タイトル・著者名・説明文を入力</li>
             <li>キーワードとカテゴリーを設定</li>
-            <li>原稿PDFと表紙データをアップロード</li>
+            <li>KPFファイルと、表紙のJPG画像をアップロード</li>
             <li>プレビューで表示崩れを確認</li>
             <li>販売価格を設定</li>
             <li>内容を確認して出版申請</li>
           </ul>
-          <div class="note"><b>メリット：</b>Amazon KDPを使うと、注文が入ってから印刷・発送される仕組みを利用できます。自分で在庫を抱えなくていいので、初めての販売にも挑戦しやすいです。</div>
+          <div class="note"><b>AIを使ったことの申告：</b>KDPでは、AIで作った文章や画像（表紙・本文の絵も含む）を使った本は、出版の手続きでそのことを知らせる決まりがあります。ChatGPTで作った文章と絵は、これにあたります。くわしくは<a href="https://kdp.amazon.co.jp/ja_JP/help/topic/G200672390" target="_blank" rel="noopener noreferrer">KDP公式のコンテンツガイドライン</a>をご確認ください。</div>
+          <div class="note"><b>メリット：</b>電子書籍なので、印刷・在庫・発送はいりません。初めての販売にも挑戦しやすいです。</div>
         </article>
 
         <div class="step">
@@ -695,7 +716,8 @@ Kindle向け電子絵本として使える、統一感のある挿絵生成用�
                 <tr><td>画像に文字が入ってしまう</td><td>プロンプトに「no text」を入れる</td></tr>
                 <tr><td>絵柄がバラバラになる</td><td>色味・画風・質感を毎回同じ言葉で指定する</td></tr>
                 <tr><td>Canvaで文字が読みにくい</td><td>背景を少し明るくする／文字に白フチをつける</td></tr>
-                <tr><td>KDPでエラーが出る</td><td>サイズ・余白・塗り足し・PDF形式を見直す</td></tr>
+                <tr><td>Kindle CreateでPDFが読み込めない</td><td>ファイル名を短くして記号を外し、デスクトップに保存してから読み込む</td></tr>
+                <tr><td>KDPで表紙がエラーになる</td><td>表紙がJPGで、幅1600×高さ2560ピクセルになっているか見直す</td></tr>
               </tbody>
             </table>
           </div>
@@ -767,7 +789,7 @@ AIを使った副業で、たった4か月で、介護の仕事の手取りと�
     document.querySelectorAll('[data-copy]').forEach(function(button){
       button.addEventListener('click',function(){
         var target=document.getElementById(button.dataset.copy);
-        navigator.clipboard.writeText(target.innerText).then(function(){
+        navigator.clipboard.writeText(target.textContent).then(function(){
           var old=button.textContent;button.textContent='コピーしました';
           setTimeout(function(){button.textContent=old},1800);
         });
